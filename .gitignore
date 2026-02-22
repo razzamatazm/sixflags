@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Capture artifacts
+captures/
+mitmdump.log
+
+# mitmproxy certs (stored in ~/.mitmproxy, not here, but just in case)
+*.pem
+*.p12
+*.cer
